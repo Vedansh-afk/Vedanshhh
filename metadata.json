@@ -1,0 +1,6 @@
+{
+  "name": "StudyDeck 7",
+  "description": "Interactive Class 7 AI exam quiz studio with PDF and file uploads across all subjects and an editable layered SVG diagram lab.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
